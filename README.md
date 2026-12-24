@@ -4,7 +4,7 @@
 <h3 align="center">AI Engineering | Backend Development | Enterprise Data Integration | Business Analytics</h3>
 
 <p align="center">
-B.Tech ECE undergraduate (2027) building AI-enabled applications, reliable data workflows, and practical decision-support solutions for real-world business problems.
+B.Tech ECE undergraduate (2027) building AI-enabled applications, reliable data workflows, and practical solutions for real-world business problems.
 </p>
 
 <p align="center">
@@ -19,11 +19,10 @@ B.Tech ECE undergraduate (2027) building AI-enabled applications, reliable data 
 ## 🚀 About Me
 
 - 🎓 B.Tech in Electronics & Communication Engineering at **Jaypee Institute of Information Technology, Noida** (2023–2027).
-- 📚 **CGPA: 8.62/10**.
+- 📚 **CGPA: 8.62/10**
 - 💼 Former Software Development Engineer Intern at **Vinicio Adivisory LLP**, with hands-on experience in Python, Flask, SQL, REST APIs, and automated data validation.
-- 🤖 Building end-to-end applications that combine backend engineering, AI model integration, enterprise data reconciliation, and interactive analytics.
-- ⚙️ Passionate about understanding business requirements, developing reliable solutions, testing outputs, and delivering practical applications.
-- 🌱 Interested in forward deployed engineering, AI-assisted software development, intelligent automation, and enterprise AI integration.
+- 🤖 Interested in Agentic AI, Forward Deployed Engineering, backend development, and enterprise AI integration.
+- ⚙️ Passionate about solving business problems through reliable, tested, and practical engineering solutions.
 - 🧠 Solved **400+ DSA problems** using C++ on LeetCode.
 
 ---
@@ -37,13 +36,12 @@ B.Tech ECE undergraduate (2027) building AI-enabled applications, reliable data 
 [GitHub Repository](https://github.com/charvi94/DataTrust) |
 [Live Demo](https://datatrust-b3rg.onrender.com)
 
-An end-to-end data quality platform designed to identify inconsistencies in customer datasets before they affect downstream business decisions.
+An end-to-end enterprise data quality platform for identifying and correcting inconsistencies in structured customer datasets.
 
 - Built automated CSV validation, duplicate detection, weighted quality scoring, and data standardization workflows.
-- Integrated REST APIs, SQLite reporting, interactive charts, geographic visualizations, and cleaned CSV downloads.
-- Added **9 automated regression tests** covering validation, cleaning, API behavior, invalid inputs, download isolation, and database functionality.
-- Improved privacy-conscious file handling with upload limits, session-specific downloads, and optional raw-record persistence.
-- Published reproducible synthetic sample data and documented system architecture, API endpoints, and limitations.
+- Integrated REST APIs, SQLite reporting, interactive visualizations, and cleaned CSV downloads.
+- Added **9 automated regression tests** covering validation, cleaning, API behaviour, and database functionality.
+- Implemented privacy-conscious file handling, upload limits, session-specific downloads, and reproducible synthetic sample data.
 
 ---
 
@@ -53,17 +51,13 @@ An end-to-end data quality platform designed to identify inconsistencies in cust
 
 [GitHub Repository](https://github.com/charvi94/WinterRescue-AI)
 
-Built for **WeMakeDevs Winter Hacks 2026 × AWS Builder Center**, WinterRescue AI is an AI-enabled decision-support platform for prioritizing cold-wave emergencies, allocating limited resources, and optimizing volunteer delivery routes.
+Developed for **WeMakeDevs Winter Hacks 2026 × AWS Builder Center**, combining agentic AI, mathematical optimization, and emergency management workflows.
 
-- Integrated a read-only, database-grounded AI assistant using the **AWS Strands Agents SDK**, Qwen 2.5, and **8 specialized tools** for emergency statistics, inventory, shelter capacity, and allocation analysis.
-- Implemented heap-based priority scheduling, Min-Cost Max-Flow shelter allocation, and Capacitated Vehicle Routing (CVRP) using Google OR-Tools.
-- Integrated FastAPI, SQLite, and a React dashboard for emergency requests, resource management, geographic visualization, and allocation monitoring.
-- Verified **77/77 automated backend tests** and **140/140 successful sequential API requests** in a local development environment.
-- Observed up to **28.04% reduction in shelter allocation distance** and **19.32% reduction in volunteer route distance** in controlled synthetic-data benchmarks.
+- Integrated a read-only, database-grounded AI assistant using AWS Strands Agents SDK, Qwen 2.5, and **8 specialized tools**.
+- Implemented heap-based priority scheduling, Min-Cost Max-Flow shelter allocation, and Capacitated Vehicle Routing (CVRP).
+- Integrated FastAPI, SQLite, and React for emergency management, geospatial visualization, and resource monitoring.
 
-#### Performance Benchmarks
-
-| Metric | Result |
+| Performance Metric | Observed Result |
 |---|---:|
 | Automated backend tests | 77/77 passed |
 | Sequential API requests | 140/140 successful |
@@ -72,27 +66,24 @@ Built for **WeMakeDevs Winter Hacks 2026 × AWS Builder Center**, WinterRescue A
 | Volunteer route distance reduction | Up to 19.32% |
 | Scheduling scalability evaluated | 10,000 requests |
 
-**Decision-Support Workflow:**
+**Workflow:** Emergency Request → Priority Scheduling → Resource Allocation → Route Optimization → AI-Assisted Analysis
 
-Emergency Request → Priority Scheduling → Resource Allocation → Route Optimization → Dashboard & AI-Assisted Analysis
-
-Results are based on synthetic emergency datasets and local prototype testing, not production performance guarantees. The AI assistant provides read-only decision support and does not autonomously dispatch volunteers or modify resource allocations.
+Benchmark results are based on synthetic emergency datasets and local prototype testing. The AI assistant provides read-only decision support and does not autonomously modify allocations.
 
 ---
 
 ### 3. Regional Office Consolidation — Precisely FutureLab 2027
 
-**Python | Entity Resolution | Data Quality | Financial Analytics | Decision Support**
+**Python | Entity Resolution | Data Integration | Financial Analytics | Decision Support**
 
 [GitHub Repository](https://github.com/charvi94/regional-office-consolidation)
 
 An enterprise data integration pipeline reconciling CRM, billing, and customer support records to support regional office consolidation decisions.
 
-- Processed **12,533 records** across three enterprise source systems using deterministic, prioritized identifier matching.
-- Achieved **89.63% billing** and **82.35% support** matching coverage through multi-level entity resolution.
-- Calculated office-level financial metrics, customer activity, operational workload, and alternative office-attribution sensitivity metrics.
-- Documented business assumptions, data-quality limitations, human-reviewed recommendations, and responsible AI-assisted development.
-- Added synthetic datasets and automated regression tests to support reproducibility.
+- Processed **12,533 records** across three independent enterprise source systems.
+- Implemented deterministic, multi-level entity resolution using normalized identifiers.
+- Calculated office-level financial metrics, customer activity, operational workload, and office-attribution sensitivity metrics.
+- Added synthetic datasets, automated regression tests, and documentation of business decisions and AI-assisted development.
 
 | Source | Records | Matching Coverage |
 |---|---:|---:|
@@ -100,7 +91,7 @@ An enterprise data integration pipeline reconciling CRM, billing, and customer s
 | Billing | 4,050 | 89.63% |
 | Support | 3,733 | 82.35% |
 
-The analysis supports human-reviewed business decisions. Matching coverage is not independently measured matching accuracy, and associated customer billing does not represent potential cost savings.
+Matching coverage is not independently measured matching accuracy. Financial metrics support human-reviewed business decisions rather than representing guaranteed cost savings.
 
 ---
 
@@ -111,84 +102,78 @@ The analysis supports human-reviewed business decisions. Matching coverage is no
 [GitHub Repository](https://github.com/charvi94/DesiScribe-AI-Poster-Generator) |
 [Live Demo](https://postergeneration.netlify.app/)
 
-An AI-powered advertisement and poster generation platform that transforms product images and business requirements into customized marketing content.
+An end-to-end generative AI application that converts product images and business requirements into customized marketing advertisements.
 
-- Integrated BLIP for product image understanding and Qwen for business suggestions, multilingual slogans, and prompt generation.
-- Connected FLUX image generation, branding preferences, optional business logos, and poster formats through a multi-stage workflow.
-- Orchestrated AI model inference using Hugging Face APIs, Flask REST APIs, and an interactive frontend.
-- Supports multiple advertisement tones and social-media-ready formats.
+- Integrated BLIP for image understanding and Qwen for business suggestions, multilingual slogans, and prompt generation.
+- Connected FLUX image generation, branding preferences, business logos, and social media-ready formats.
+- Orchestrated multiple AI models through Hugging Face APIs, Flask REST APIs, and an interactive frontend.
 
-**AI Workflow:**
-
-Product Image → BLIP Captioning → Qwen Text & Prompt Generation → FLUX Image Generation → Customized Marketing Poster
+**AI Workflow:** Product Image → BLIP Captioning → Qwen Text & Prompt Generation → FLUX → Customized Marketing Poster
 
 ---
 
-### 5. Customer Churn Prediction & Business Insights
+### 5. Vera AI — Magicpin AI Challenge
+
+**Python | FastAPI | Pydantic | REST APIs | Stateful Conversations | JSON | Scenario-Based Testing**
+
+[GitHub Repository](https://github.com/charvi94/magicpin-ai-challenge)
+
+A stateful conversational bot developed for the Magicpin AI Challenge to simulate customer and merchant engagement in a local commerce environment.
+
+- Implemented deterministic conversational logic and in-memory state management across merchant, customer, category, and trigger contexts.
+- Developed five HTTP API endpoints using FastAPI and Pydantic for context handling, event processing, conversation replies, health checks, and metadata.
+- Integrated offer-selection logic, merchant performance-based responses, and context-aware customer engagement.
+- Included local testing, batch-based evaluation, interaction datasets, and judge simulation infrastructure.
+
+**Workflow:** Business Context → Conversation State → Engagement Logic → Offer and Response Selection → API Response
+
+---
+
+### 6. Customer Churn Prediction & Business Insights
 
 **Python | PostgreSQL | SQL | Scikit-learn | Power BI**
 
 [GitHub Repository](https://github.com/charvi94/Customer-Churn-Prediction)
 
-An end-to-end analytics and machine learning project investigating customer attrition and identifying customer retention opportunities.
+An end-to-end analytics and machine learning project identifying customer churn patterns and customer retention opportunities.
 
 - Analyzed **7,043 original customer records**, producing a cleaned dataset of **7,032 customers**.
-- Trained and evaluated **3 machine learning models**: Logistic Regression, Decision Tree, and Random Forest.
-- Selected Logistic Regression with **83.48% ROC-AUC** and **79.39% accuracy**.
-- Developed **3 interactive Power BI dashboard pages** containing **6 KPIs**.
-- Identified churn patterns involving contract type, tenure, internet service, payment method, and monthly charges.
-
-#### Model Performance
-
-| Model | Accuracy | ROC-AUC |
-|---|---:|---:|
-| Logistic Regression | 79.39% | 83.48% |
-| Random Forest | 78.61% | 82.28% |
-| Decision Tree | 70.65% | 62.69% |
+- Evaluated three machine learning models, selecting Logistic Regression with **83.48% ROC-AUC** and **79.39% accuracy**.
+- Developed three interactive Power BI dashboard pages containing six business KPIs.
+- Identified churn patterns involving contract type, tenure, payment method, internet service, and monthly charges.
 
 ---
 
-### 6. AGEWATT — Wear-Aware Solar Tracking
-
-**Python | Machine Learning | Streamlit | Sensor Data Analytics**
-
-B.Tech major project focused on energy-efficient solar tracking under changing actuator wear and motor energy costs.
-
-- Designed decision logic comparing expected solar energy gains with predicted motor movement costs.
-- Incorporated actuator degradation, historical movement, motor energy, and irradiance-related inputs into tracking decisions.
-- Explored machine learning and rule-based approaches for wear-aware decision-making.
-- Developed a Streamlit interface for simulation, model evaluation, and visualization.
-
----
-
-### 7. Digital Image Forgery Detection Engine
+### 7. Digital Image Forgery Detection
 
 **Python | PyTorch | TruFor | Computer Vision | Streamlit | Docker**
 
 [GitHub Repository](https://github.com/charvi94/Image-Forgery-Detection)
 
-An image forensic analysis application based on the TruFor research framework for identifying and localizing potentially manipulated regions in digital images.
+An educational image-forensics application built around the existing TruFor research framework.
 
-- Integrated transformer-based image forgery detection and noise fingerprint analysis.
-- Developed a Streamlit interface for image uploads and forensic analysis.
-- Supported whole-image forgery scoring, pixel-level localization maps, and confidence visualization.
-- Integrated Docker-based inference with CPU and GPU execution options.
+- Integrates transformer-based image forgery detection and noise fingerprint analysis.
+- Supports forgery scoring, pixel-level localization maps, and confidence visualization.
+- Includes a Streamlit interface and Docker-based CPU/GPU inference.
+
+Original TruFor research authorship and applicable licenses are acknowledged in the repository.
 
 ---
 
-### 8. Delhi Metro Route Planner
+### 8. MetroGo — Delhi Metro Route Planner
 
-**Python | Flask | Graph Algorithms | REST APIs | JavaScript**
+**Python | Flask | Graph Algorithms | Dijkstra's Algorithm | HTML | CSS**
 
 [GitHub Repository](https://github.com/charvi94/MetroGo-Delhi-Metro-Route-Planner) |
 [Live Demo](https://delhi-metro-planner.onrender.com)
 
-A graph-based transit route planning application for computing shortest paths across the Delhi Metro network.
+A graph-based route planning application supporting weighted shortest-path computation and interchange-aware routing.
 
-- Implemented Dijkstra's algorithm using adjacency lists and priority queues.
-- Developed shortest-path computation, route visualization, and interchange guidance.
-- Integrated Flask REST APIs with a responsive JavaScript frontend.
-- Deployed the application on Render.
+- Uses adjacency lists, priority queues, and Dijkstra's algorithm.
+- Includes station validation, route visualization, and automated routing tests.
+- Supports continuous integration through GitHub Actions.
+
+The original project attribution and adaptation details are documented in the repository.
 
 ---
 
@@ -208,7 +193,7 @@ A graph-based transit route planning application for computing shortest paths ac
 **November 2025 – December 2025**
 
 - Developed responsive web interfaces using HTML, CSS, and JavaScript.
-- Implemented frontend functionality and performed debugging and functional improvements.
+- Implemented frontend functionality, debugging, and functional improvements.
 
 ---
 
@@ -223,52 +208,30 @@ A graph-based transit route planning application for computing shortest paths ac
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
 </p>
 
-### 🤖 AI & Machine Learning
+### AI, Machine Learning & Optimization
 
 <p align="left">
 <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
 <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
 <img src="https://img.shields.io/badge/AWS_Strands_Agents-232F3E?style=for-the-badge&logo=amazon&logoColor=white"/>
 <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white"/>
 </p>
 
-- Agentic AI and Tool Calling
-- AWS Strands Agents SDK
-- Database-Grounded AI Assistants
-- LLM Integration
-- Vision-Language Models
-- Generative AI
-- BLIP Image Captioning
-- Qwen LLM
-- FLUX Image Generation
-- Prompt Engineering
-- Computer Vision
-- Machine Learning
-- AI Workflow Automation
-- Mathematical Optimization using Google OR-Tools
+Agentic AI, Tool Calling, LLM Integration, Vision-Language Models, Generative AI, Prompt Engineering, Transformers, BLIP, Qwen, FLUX, Computer Vision, Machine Learning, Google OR-Tools
 
-### ⚙️ Backend Development & Integrations
+### Backend Development & Testing
 
 <p align="left">
 <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge&logo=postman&logoColor=white"/>
 <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
 <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white"/>
 </p>
 
-- REST API Development
-- API Integration
-- Backend Application Development
-- JSON Processing
-- Workflow Automation
-- API Testing
-- Automated Regression Testing
-- Debugging and Error Handling
+REST API Development, Pydantic, JSON Processing, API Integration, State Management, Workflow Automation, Regression Testing, API Validation, Debugging
 
-### 📊 Data Engineering & Business Analytics
+### Data Engineering & Business Analytics
 
 <p align="left">
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
@@ -278,19 +241,9 @@ A graph-based transit route planning application for computing shortest paths ac
 <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
 </p>
 
-- Enterprise Data Integration
-- Entity Resolution
-- Data Quality and Validation
-- Data Cleaning and Standardization
-- Data Reconciliation
-- Exploratory Data Analysis
-- Financial and Business Analytics
-- Statistical Testing
-- KPI Analysis
-- Dashboard Development
-- Data-driven Decision Making
+Enterprise Data Integration, Entity Resolution, Data Validation, Data Cleaning, Data Reconciliation, Financial Analytics, Statistical Testing, KPI Analysis, Business Intelligence
 
-### 🗄️ Databases
+### Databases
 
 <p align="left">
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
@@ -298,25 +251,13 @@ A graph-based transit route planning application for computing shortest paths ac
 <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white"/>
 </p>
 
-- SQL Joins
-- Subqueries and CTEs
-- Window Functions
-- Data Aggregation
-- Database Management
+SQL Joins, Subqueries, CTEs, Window Functions, Data Aggregation, Database Management
 
-### 🌐 Frontend & Visualization
+### Frontend & Visualization
 
-<p align="left">
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-<img src="https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white"/>
-</p>
+HTML, CSS, JavaScript, React, Streamlit, Chart.js, Leaflet, Power BI
 
-### ☁️ Tools & Deployment
+### Tools & Deployment
 
 <p align="left">
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
@@ -326,77 +267,48 @@ A graph-based transit route planning application for computing shortest paths ac
 <img src="https://img.shields.io/badge/AWS_EC2-FF9900?style=for-the-badge&logo=amazon&logoColor=white"/>
 <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black"/>
 <img src="https://img.shields.io/badge/Netlify-00C7B5?style=for-the-badge&logo=netlify&logoColor=black"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
 </p>
 
-### 🧠 Core Computer Science
+### Core Computer Science
 
-- Data Structures & Algorithms
-- Object-Oriented Programming
-- Database Management Systems
-- Operating Systems
-- Computer Networks
-- Graph Algorithms
-- System Design Fundamentals
-- Software Testing and Debugging
-- Algorithm Design and Optimization
+Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer Networks, Graph Algorithms, System Design Fundamentals
 
 ---
 
 ## 🛠️ Engineering Approach
 
 - Understand business requirements and define meaningful success metrics.
-- Translate business problems into practical engineering solutions.
-- Build end-to-end workflows using appropriate APIs, data pipelines, and AI models.
-- Validate data, verify calculations, test edge cases, and document assumptions.
-- Use AI-assisted development responsibly by understanding and validating generated code.
-- Prioritize usability, reliability, reproducibility, data privacy, and human review.
+- Translate business problems into practical AI-enabled and backend solutions.
+- Validate data, test edge cases, verify AI-generated code, and document assumptions.
+- Prioritize reliability, reproducibility, usability, and responsible AI development.
 
 ---
 
 ## 🌱 Currently Learning
 
-- Advanced Agentic AI and autonomous workflow orchestration
-- Multi-agent systems and human-in-the-loop workflows
-- Retrieval-Augmented Generation (RAG)
-- Vector search and embeddings
+- Advanced Agentic AI and multi-agent orchestration
+- Retrieval-Augmented Generation (RAG) and vector search
 - Enterprise system integrations
 - Finance workflows, invoice reconciliation, and procure-to-pay fundamentals
-- AI evaluation and guardrails
-- Scalable backend architecture
+- AI evaluation, guardrails, and scalable backend architecture
 
 ---
 
 ## 🏆 Achievements & Certifications
 
-- 🧠 Solved **400+ DSA problems** on LeetCode using C++.
-- 🏅 **State-Level Qualifier — OpenAI x NxtWave Hackathon**.
-- ❄️ **WeMakeDevs Winter Hacks 2026 × AWS Builder Center** — Built WinterRescue AI, an intelligent emergency resource allocation platform.
-- 📚 Completed the **McKinsey Forward Learning Program**.
-- 🚀 **Precisely FutureLab 2027** — Completed Problem 3 regional office consolidation submission.
-- 🎓 **CGPA: 8.62/10**.
+- Solved **400+ DSA problems** on LeetCode.
+- **State-Level Qualifier — OpenAI x NxtWave Hackathon.**
+- **WeMakeDevs Winter Hacks 2026 × AWS Builder Center** — WinterRescue AI.
+- **Precisely FutureLab 2027** — Completed regional office consolidation challenge submission.
+- Completed the **McKinsey Forward Learning Program**.
 
 ---
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <a href="https://github.com/charvi94">
-    <img src="https://github-readme-stats.vercel.app/api?username=charvi94&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
-  </a>
-  <a href="https://github.com/charvi94">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=charvi94&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
-  </a>
-</p>
-
----
-
-## 🔥 GitHub Activity
-
-<p align="center">
-  <a href="https://github.com/charvi94">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=charvi94&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
-  </a>
+  <img src="https://github-readme-stats.vercel.app/api?username=charvi94&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=charvi94&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
 </p>
 
 ---
