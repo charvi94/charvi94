@@ -1,3 +1,4 @@
+
 # Hi, I'm Charvi Anand 👋
 
 <h3 align="center">AI Engineering | Backend Development | Enterprise Data Integration | Business Analytics</h3>
@@ -19,7 +20,7 @@ B.Tech ECE undergraduate (2027) building AI-enabled applications, reliable data 
 
 - 🎓 B.Tech in Electronics & Communication Engineering at **Jaypee Institute of Information Technology, Noida** (2023–2027).
 - 📚 **CGPA: 8.62/10**.
-- 💼 Former Software Development Engineer Intern at **Vinicio Adivisory LLP**, with hands-on experience in Python, Flask, SQL, REST APIs, and automated data validation.
+- 💼 Former Software Development Engineer Intern at **Vinicio Advisory LLP**, with hands-on experience in Python, Flask, SQL, REST APIs, and automated data validation.
 - 🤖 Building end-to-end applications that combine backend engineering, AI model integration, enterprise data reconciliation, and interactive analytics.
 - ⚙️ Passionate about understanding business requirements, developing reliable solutions, testing outputs, and delivering practical applications.
 - 🌱 Interested in forward deployed engineering, AI-assisted software development, intelligent automation, and enterprise AI integration.
@@ -46,7 +47,40 @@ An end-to-end data quality platform designed to identify inconsistencies in cust
 
 ---
 
-### 2. Regional Office Consolidation — Precisely FutureLab 2027
+### 2. WinterRescue AI — Intelligent Emergency Resource Allocation
+
+**Python | FastAPI | AWS Strands Agents | Ollama | Qwen 2.5 | Google OR-Tools | React | SQLite | Pytest**
+
+[GitHub Repository](https://github.com/charvi94/WinterRescue-AI)
+
+Built for **WeMakeDevs Winter Hacks 2026 × AWS Builder Center**, WinterRescue AI is an AI-enabled decision-support platform for prioritizing cold-wave emergencies, allocating limited resources, and optimizing volunteer delivery routes.
+
+- Integrated a read-only, database-grounded AI assistant using the **AWS Strands Agents SDK**, Qwen 2.5, and **8 specialized tools** for emergency statistics, inventory, shelter capacity, and allocation analysis.
+- Implemented heap-based priority scheduling, Min-Cost Max-Flow shelter allocation, and Capacitated Vehicle Routing (CVRP) using Google OR-Tools.
+- Integrated FastAPI, SQLite, and a React dashboard for emergency requests, resource management, geographic visualization, and allocation monitoring.
+- Verified **77/77 automated backend tests** and **140/140 successful sequential API requests** in a local development environment.
+- Observed up to **28.04% reduction in shelter allocation distance** and **19.32% reduction in volunteer route distance** in controlled synthetic-data benchmarks.
+
+#### Performance Benchmarks
+
+| Metric | Result |
+|---|---:|
+| Automated backend tests | 77/77 passed |
+| Sequential API requests | 140/140 successful |
+| Priority scheduling improvement | Up to 72.54% |
+| Shelter allocation distance reduction | Up to 28.04% |
+| Volunteer route distance reduction | Up to 19.32% |
+| Scheduling scalability evaluated | 10,000 requests |
+
+**Decision-Support Workflow:**
+
+Emergency Request → Priority Scheduling → Resource Allocation → Route Optimization → Dashboard & AI-Assisted Analysis
+
+Results are based on synthetic emergency datasets and local prototype testing, not production performance guarantees. The AI assistant provides read-only decision support and does not autonomously dispatch volunteers or modify resource allocations.
+
+---
+
+### 3. Regional Office Consolidation — Precisely FutureLab 2027
 
 **Python | Entity Resolution | Data Quality | Financial Analytics | Decision Support**
 
@@ -70,11 +104,11 @@ The analysis supports human-reviewed business decisions. Matching coverage is no
 
 ---
 
-### 3. Desi Scribe — AI-Powered Marketing Automation
+### 4. Desi Scribe — AI-Powered Marketing Automation
 
 **Python | Flask | BLIP | Qwen 2.5 | FLUX | Hugging Face | REST APIs | JavaScript**
 
-[GitHub Repository](https://github.com/charvi94/desiscribe) |
+[GitHub Repository](https://github.com/charvi94/DesiScribe-AI-Poster-Generator) |
 [Live Demo](https://postergeneration.netlify.app/)
 
 An AI-powered advertisement and poster generation platform that transforms product images and business requirements into customized marketing content.
@@ -90,7 +124,7 @@ Product Image → BLIP Captioning → Qwen Text & Prompt Generation → FLUX Ima
 
 ---
 
-### 4. Customer Churn Prediction & Business Insights
+### 5. Customer Churn Prediction & Business Insights
 
 **Python | PostgreSQL | SQL | Scikit-learn | Power BI**
 
@@ -114,7 +148,7 @@ An end-to-end analytics and machine learning project investigating customer attr
 
 ---
 
-### 5. AGEWATT — Wear-Aware Solar Tracking
+### 6. AGEWATT — Wear-Aware Solar Tracking
 
 **Python | Machine Learning | Streamlit | Sensor Data Analytics**
 
@@ -127,22 +161,22 @@ B.Tech major project focused on energy-efficient solar tracking under changing a
 
 ---
 
-### 6. Digital Image Forgery Detection Engine
+### 7. Digital Image Forgery Detection Engine
 
-**Python | ResNet | Machine Learning | Computer Vision | Streamlit**
+**Python | PyTorch | TruFor | Computer Vision | Streamlit | Docker**
 
-[GitHub Repository](https://github.com/charvi94/Image_tempering)
+[GitHub Repository](https://github.com/charvi94/Image-Forgery-Detection)
 
-An automated image forensic analysis application for identifying manipulated images.
+An image forensic analysis application based on the TruFor research framework for identifying and localizing potentially manipulated regions in digital images.
 
-- Fine-tuned a ResNet architecture using the CASIA dataset.
-- Implemented image feature extraction and classification workflows.
-- Added feature caching to improve evaluation efficiency.
-- Developed an interactive Streamlit interface to present detection results.
+- Integrated transformer-based image forgery detection and noise fingerprint analysis.
+- Developed a Streamlit interface for image uploads and forensic analysis.
+- Supported whole-image forgery scoring, pixel-level localization maps, and confidence visualization.
+- Integrated Docker-based inference with CPU and GPU execution options.
 
 ---
 
-### 7. Delhi Metro Route Planner
+### 8. Delhi Metro Route Planner
 
 **Python | Flask | Graph Algorithms | REST APIs | JavaScript**
 
@@ -160,7 +194,7 @@ A graph-based transit route planning application for computing shortest paths ac
 
 ## 💼 Professional Experience
 
-### Software Development Engineer Intern — Vinicio Adivisory LLP
+### Software Development Engineer Intern — Vinicio Advisory LLP
 
 **July 2026 – August 2026 | Remote**
 
@@ -196,8 +230,13 @@ A graph-based transit route planning application for computing shortest paths ac
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
 <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
 <img src="https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+<img src="https://img.shields.io/badge/AWS_Strands_Agents-232F3E?style=for-the-badge&logo=amazon&logoColor=white"/>
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white"/>
 </p>
 
+- Agentic AI and Tool Calling
+- AWS Strands Agents SDK
+- Database-Grounded AI Assistants
 - LLM Integration
 - Vision-Language Models
 - Generative AI
@@ -208,13 +247,16 @@ A graph-based transit route planning application for computing shortest paths ac
 - Computer Vision
 - Machine Learning
 - AI Workflow Automation
+- Mathematical Optimization using Google OR-Tools
 
 ### ⚙️ Backend Development & Integrations
 
 <p align="left">
 <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
 <img src="https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge&logo=postman&logoColor=white"/>
 <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white"/>
 </p>
 
 - REST API Development
@@ -223,6 +265,7 @@ A graph-based transit route planning application for computing shortest paths ac
 - JSON Processing
 - Workflow Automation
 - API Testing
+- Automated Regression Testing
 - Debugging and Error Handling
 
 ### 📊 Data Engineering & Business Analytics
@@ -267,8 +310,10 @@ A graph-based transit route planning application for computing shortest paths ac
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
 <img src="https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white"/>
 </p>
 
 ### ☁️ Tools & Deployment
@@ -277,9 +322,10 @@ A graph-based transit route planning application for computing shortest paths ac
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/AWS_EC2-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/AWS_EC2-FF9900?style=for-the-badge&logo=amazon&logoColor=white"/>
 <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black"/>
-<img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white"/>
+<img src="https://img.shields.io/badge/Netlify-00C7B5?style=for-the-badge&logo=netlify&logoColor=black"/>
 <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
 </p>
 
@@ -293,6 +339,7 @@ A graph-based transit route planning application for computing shortest paths ac
 - Graph Algorithms
 - System Design Fundamentals
 - Software Testing and Debugging
+- Algorithm Design and Optimization
 
 ---
 
@@ -309,8 +356,8 @@ A graph-based transit route planning application for computing shortest paths ac
 
 ## 🌱 Currently Learning
 
-- Agentic AI and autonomous workflow orchestration
-- Tool calling and human-in-the-loop workflows
+- Advanced Agentic AI and autonomous workflow orchestration
+- Multi-agent systems and human-in-the-loop workflows
 - Retrieval-Augmented Generation (RAG)
 - Vector search and embeddings
 - Enterprise system integrations
@@ -324,6 +371,7 @@ A graph-based transit route planning application for computing shortest paths ac
 
 - 🧠 Solved **400+ DSA problems** on LeetCode using C++.
 - 🏅 **State-Level Qualifier — OpenAI x NxtWave Hackathon**.
+- ❄️ **WeMakeDevs Winter Hacks 2026 × AWS Builder Center** — Built WinterRescue AI, an intelligent emergency resource allocation platform.
 - 📚 Completed the **McKinsey Forward Learning Program**.
 - 🚀 **Precisely FutureLab 2027** — Completed Problem 3 regional office consolidation submission.
 - 🎓 **CGPA: 8.62/10**.
