@@ -20,7 +20,7 @@ B.Tech ECE undergraduate (2027) building AI-enabled applications, reliable data 
 
 - 🎓 B.Tech in Electronics & Communication Engineering at **Jaypee Institute of Information Technology, Noida** (2023–2027).
 - 📚 **CGPA: 8.62/10**.
-- 💼 Former Software Development Engineer Intern at **Vinicio Advisory LLP**, with hands-on experience in Python, Flask, SQL, REST APIs, and automated data validation.
+- 💼 Former Software Development Engineer Intern at **Vinicio Adivisory LLP**, with hands-on experience in Python, Flask, SQL, REST APIs, and automated data validation.
 - 🤖 Building end-to-end applications that combine backend engineering, AI model integration, enterprise data reconciliation, and interactive analytics.
 - ⚙️ Passionate about understanding business requirements, developing reliable solutions, testing outputs, and delivering practical applications.
 - 🌱 Interested in forward deployed engineering, AI-assisted software development, intelligent automation, and enterprise AI integration.
@@ -194,7 +194,7 @@ A graph-based transit route planning application for computing shortest paths ac
 
 ## 💼 Professional Experience
 
-### Software Development Engineer Intern — Vinicio Advisory LLP
+### Software Development Engineer Intern — Vinicio Adivisory LLP
 
 **July 2026 – August 2026 | Remote**
 
