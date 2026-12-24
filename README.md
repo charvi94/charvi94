@@ -146,7 +146,7 @@ An automated image forensic analysis application for identifying manipulated ima
 
 **Python | Flask | Graph Algorithms | REST APIs | JavaScript**
 
-[GitHub Repository](https://github.com/charvi94/metro_go_project) |
+[GitHub Repository](https://github.com/charvi94/MetroGo-Delhi-Metro-Route-Planner) |
 [Live Demo](https://delhi-metro-planner.onrender.com)
 
 A graph-based transit route planning application for computing shortest paths across the Delhi Metro network.
@@ -326,7 +326,7 @@ A graph-based transit route planning application for computing shortest paths ac
 - 🏅 **State-Level Qualifier — OpenAI x NxtWave Hackathon**.
 - 📚 Completed the **McKinsey Forward Learning Program**.
 - 🚀 **Precisely FutureLab 2027** — Completed Problem 3 regional office consolidation submission.
-- 🎓 **CGPA: 8.54/10**.
+- 🎓 **CGPA: 8.62/10**.
 
 ---
 
