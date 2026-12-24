@@ -18,8 +18,8 @@ B.Tech ECE undergraduate (2027) building AI-enabled applications, reliable data 
 ## 🚀 About Me
 
 - 🎓 B.Tech in Electronics & Communication Engineering at **Jaypee Institute of Information Technology, Noida** (2023–2027).
-- 📚 **CGPA: 8.54/10**.
-- 💼 Former Software Development Engineer Intern at **Vinicio Advisory LLP**, with hands-on experience in Python, Flask, SQL, REST APIs, and automated data validation.
+- 📚 **CGPA: 8.62/10**.
+- 💼 Former Software Development Engineer Intern at **Vinicio Adivisory LLP**, with hands-on experience in Python, Flask, SQL, REST APIs, and automated data validation.
 - 🤖 Building end-to-end applications that combine backend engineering, AI model integration, enterprise data reconciliation, and interactive analytics.
 - ⚙️ Passionate about understanding business requirements, developing reliable solutions, testing outputs, and delivering practical applications.
 - 🌱 Interested in forward deployed engineering, AI-assisted software development, intelligent automation, and enterprise AI integration.
@@ -114,30 +114,7 @@ An end-to-end analytics and machine learning project investigating customer attr
 
 ---
 
-### 5. E-commerce Analytics & A/B Testing
-
-**PostgreSQL | SQL | Python | Statistics | Power BI**
-
-An analytical project focused on customer behavior, revenue analysis, purchasing patterns, and experimentation.
-
-- Analyzed Olist e-commerce customer, order, product, payment, and order-item datasets containing approximately **99,000 orders**.
-- Cleaned and joined multi-table datasets, segmented customers, and evaluated purchasing behavior.
-- Analyzed a separate A/B testing dataset containing **2 million observations**.
-- Applied two-proportion Z-testing and confidence intervals to evaluate conversion performance.
-- Developed Power BI reports to communicate analytical findings and business implications.
-
-#### A/B Testing Results
-
-| Metric | Result |
-|---|---:|
-| Control Conversion Rate | 10.0092% |
-| Variant Conversion Rate | 10.9884% |
-| Absolute Improvement | 0.9792 percentage points |
-| Total Observations | 2,000,000 |
-
----
-
-### 6. AGEWATT — Wear-Aware Solar Tracking
+### 5. AGEWATT — Wear-Aware Solar Tracking
 
 **Python | Machine Learning | Streamlit | Sensor Data Analytics**
 
@@ -150,7 +127,7 @@ B.Tech major project focused on energy-efficient solar tracking under changing a
 
 ---
 
-### 7. Digital Image Forgery Detection Engine
+### 6. Digital Image Forgery Detection Engine
 
 **Python | ResNet | Machine Learning | Computer Vision | Streamlit**
 
@@ -165,7 +142,7 @@ An automated image forensic analysis application for identifying manipulated ima
 
 ---
 
-### 8. Delhi Metro Route Planner
+### 7. Delhi Metro Route Planner
 
 **Python | Flask | Graph Algorithms | REST APIs | JavaScript**
 
@@ -183,7 +160,7 @@ A graph-based transit route planning application for computing shortest paths ac
 
 ## 💼 Professional Experience
 
-### Software Development Engineer Intern — Vinicio Advisory LLP
+### Software Development Engineer Intern — Vinicio Adivisory LLP
 
 **July 2026 – August 2026 | Remote**
 
